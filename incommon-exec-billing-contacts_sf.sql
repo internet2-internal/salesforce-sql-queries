@@ -1,3 +1,6 @@
+/* Copyright © 2018 Internet2
+This work is licensed under a https://creativecommons.org/licenses/by/4.0/ Creative Commons Attribution 4.0 International License. */
+
 SELECT * FROM (SELECT A.NAME AS E_ACCT_NAME, C.FIRST_NAME__C AS EXEC_FNAME, C.LAST_NAME__C AS EXEC_LNAME, C.CONTACT_EMAIL__C AS EXEC_MAIL
 FROM SF_CONTACT_AFFILIATION__C C JOIN SF_ACCOUNT A ON C.ACCOUNT__C = A.ID
 WHERE C.SERVICE__C LIKE '%InCommon%' AND C.STATUS__C = 'Current' AND C.ROLE__C LIKE '%Exec%') AS EX
